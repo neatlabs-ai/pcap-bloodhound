@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pcap-bloodhound"
+version = "1.0.0"
+description = "Passive network threat hunter — surfaces C2 beaconing, DNS tunneling, NTLM hashes, cleartext creds, and data exfiltration from PCAP files."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Security 360, LLC DBA NEATLABS™"},
+]
+keywords = [
+    "pcap", "network-security", "threat-hunting", "cybersecurity",
+    "beaconing", "dns-tunneling", "ntlm", "incident-response",
+    "cmmc", "nist-800-171", "defense-industrial-base",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: System :: Networking :: Monitoring",
+    "Typing :: Typed",
+]
+dependencies = [
+    "scapy>=2.5.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+gui = [
+    "customtkinter>=5.2.0",
+    "matplotlib>=3.7.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.4.0",
+    "mypy>=1.5",
+]
+
+[project.scripts]
+bloodhound = "bloodhound.cli:run_cli"
+
+[project.urls]
+Homepage = "https://github.com/neatlabs/pcap-bloodhound"
+Documentation = "https://github.com/neatlabs/pcap-bloodhound#readme"
+Issues = "https://github.com/neatlabs/pcap-bloodhound/issues"
+
+[tool.setuptools.packages.find]
+include = ["bloodhound*"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "D", "UP", "S", "B", "A", "C4"]
+ignore = ["D100", "D104", "S101", "S311"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
