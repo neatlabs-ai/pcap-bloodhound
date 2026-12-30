@@ -213,5 +213,5 @@ Apache License 2.0 — see [LICENSE](LICENSE).
 ## Author
 
 **Security 360, LLC DBA NEATLABS™**
-Service-Disabled Veteran-Owned Small Business (SDVOSB)
+Veteran-Owned Small Business (VOSB)
 CMMC & Cybersecurity Consulting for the Defense Industrial Base
