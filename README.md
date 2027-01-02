@@ -26,7 +26,7 @@ Drop a PCAP. Get findings. No manual filtering.
 
 ```bash
 # Clone
-git clone https://github.com/neatlabs/pcap-bloodhound.git
+git clone https://github.com/neatlabs-ai/pcap-bloodhound.git
 cd pcap-bloodhound
 
 # Install with GUI support

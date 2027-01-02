@@ -53,9 +53,9 @@ dev = [
 bloodhound = "bloodhound.cli:run_cli"
 
 [project.urls]
-Homepage = "https://github.com/neatlabs/pcap-bloodhound"
-Documentation = "https://github.com/neatlabs/pcap-bloodhound#readme"
-Issues = "https://github.com/neatlabs/pcap-bloodhound/issues"
+Homepage = "https://github.com/neatlabs-ai/pcap-bloodhound"
+Documentation = "https://github.com/neatlabs-ai/pcap-bloodhound#readme"
+Issues = "https://github.com/neatlabs-ai/pcap-bloodhound/issues"
 
 [tool.setuptools.packages.find]
 include = ["bloodhound*"]
